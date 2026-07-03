@@ -2,7 +2,7 @@
 ### Hi there 👋🏻
 
 Brief recap of my current activity:
-- PhD student in <b>Computer Science</b>, optimizing AI inference on AI accelerators, with a focus on GPUs Tile-centric architectures. @<a href='https://iecs.unitn.it/' target="_blank">University of Trento</a>.
+- PhD student in <b>Computer Science</b>, optimizing AI inference on AI accelerators, with a focus on Tile-centric accelerators (e.g. Tenstorrent, Cerebras). @<a href='https://iecs.unitn.it/' target="_blank">University of Trento</a>.
 
 ### Contact
 - Personal email: <a href= "mailto:raffijacopo@gmail.com" target="_blank">raffijacopo@gmail.com</a>
